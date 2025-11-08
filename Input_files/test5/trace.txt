@@ -1,0 +1,10 @@
+FORK, 2
+IF_CHILD, 0
+FORK, 1
+IF_CHILD, 0
+EXEC program2, 1
+ENDIF, 0
+CPU, 3
+IF_PARENT, 0
+EXEC program1, 1
+ENDIF, 0

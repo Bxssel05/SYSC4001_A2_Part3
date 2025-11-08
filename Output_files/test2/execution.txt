@@ -1,0 +1,45 @@
+0, 1, switch to kernel mode
+1, 10, context saved
+11, 1, find vector 2 in memory position 0x0004
+12, 1, load address 0X0695 into the PC
+13, 2, FORK syscall initiated
+13, 0, scheduler called
+13, 1, IRET
+14, 1, switch to kernel mode
+15, 10, context saved
+25, 1, find vector 3 in memory position 0x0006
+26, 1, load address 0X042B into the PC
+27, 3, EXEC syscall initiated
+27, 150, loading program into memory
+177, 0, scheduler called
+177, 1, IRET
+178, 1, switch to kernel mode
+179, 10, context saved
+189, 1, find vector 2 in memory position 0x0004
+190, 1, load address 0X0695 into the PC
+191, 2, FORK syscall initiated
+191, 0, scheduler called
+191, 1, IRET
+192, 1, switch to kernel mode
+193, 10, context saved
+203, 1, find vector 3 in memory position 0x0006
+204, 1, load address 0X042B into the PC
+205, 3, EXEC syscall initiated
+205, 225, loading program into memory
+430, 0, scheduler called
+430, 1, IRET
+431, 53, CPU Burst
+484, 0, scheduler called
+484, 1, IRET
+485, 1, switch to kernel mode
+486, 10, context saved
+496, 1, find vector 3 in memory position 0x0006
+497, 1, load address 0X042B into the PC
+498, 3, EXEC syscall initiated
+498, 225, loading program into memory
+723, 0, scheduler called
+723, 1, IRET
+724, 53, CPU Burst
+777, 0, scheduler called
+777, 1, IRET
+778, 205, CPU Burst
